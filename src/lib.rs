@@ -14,6 +14,7 @@ use crate::memory::Memory;
 asr::async_main!(stable);
 asr::panic_handler!();
 
+#[allow(unused_macros)]
 macro_rules! check_state_changed {
     ($var:ident, $state:ident) => {
         if $var != $state.$var {
@@ -28,6 +29,7 @@ macro_rules! check_state_changed {
     };
 }
 
+#[allow(unused_macros)]
 macro_rules! check_update_state_changed {
     ($var:ident, $state:ident) => {
         check_state_changed!($var, $state);
@@ -207,7 +209,9 @@ fn handle_loads(state: &mut AutosplitterState, memory: &Memory) {
 
     let game_time_paused = (streaming_paused && !player_unloaded)
         || is_loading_screen
-        || (surrogate_currently_open_panel == -1 && !surrogate_allow_menu_close);
+        || (surrogate_active
+            && surrogate_currently_open_panel == -1
+            && !surrogate_allow_menu_close);
     if game_time_paused {
         asr::timer::pause_game_time();
     } else {
