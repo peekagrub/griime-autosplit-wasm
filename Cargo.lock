@@ -11,7 +11,7 @@ checksum = "d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56"
 [[package]]
 name = "asr"
 version = "0.1.0"
-source = "git+https://github.com/peekagrub/asr?branch=unity-il2cpp-table-lookup#019061054267cc6e1af400e54c59230946ba75b4"
+source = "git+https://github.com/LiveSplit/asr.git#06f244ead9d700618b5bd22b0ddb334c0c791b57"
 dependencies = [
  "arrayvec",
  "asr-derive",
@@ -23,7 +23,7 @@ dependencies = [
 [[package]]
 name = "asr-derive"
 version = "0.1.0"
-source = "git+https://github.com/peekagrub/asr?branch=unity-il2cpp-table-lookup#019061054267cc6e1af400e54c59230946ba75b4"
+source = "git+https://github.com/LiveSplit/asr.git#06f244ead9d700618b5bd22b0ddb334c0c791b57"
 dependencies = [
  "heck",
  "proc-macro2",
